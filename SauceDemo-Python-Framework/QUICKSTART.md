@@ -173,4 +173,3 @@ pytest tests/ --html=reports/report.html --self-contained-html
 ### Viewing Screenshots
 
 When tests fail, screenshots are automatically saved to `screenshots/` folder.
-```

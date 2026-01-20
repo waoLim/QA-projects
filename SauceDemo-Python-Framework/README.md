@@ -194,4 +194,3 @@ Contains user credentials for different test scenarios
 
 ### `products.json`
 Contains product information and checkout data
-```
