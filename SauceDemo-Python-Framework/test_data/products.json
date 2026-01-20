@@ -1,0 +1,42 @@
+{
+  "single_product": {
+    "product_name": "Sauce Labs Backpack",
+    "checkout_info": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "postal_code": "12345"
+    }
+  },
+  "multiple_products": [
+    {
+      "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+      "checkout_info": {
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "postal_code": "67890"
+      }
+    },
+    {
+      "products": ["Sauce Labs Bolt T-Shirt", "Sauce Labs Fleece Jacket", "Sauce Labs Onesie"],
+      "checkout_info": {
+        "first_name": "Bob",
+        "last_name": "Johnson",
+        "postal_code": "54321"
+      }
+    }
+  ],
+  "all_products": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light",
+    "Sauce Labs Bolt T-Shirt",
+    "Sauce Labs Fleece Jacket",
+    "Sauce Labs Onesie",
+    "Test.allTheThings() T-Shirt (Red)"
+  ],
+  "sort_options": {
+    "name_asc": "az",
+    "name_desc": "za",
+    "price_asc": "lohi",
+    "price_desc": "hilo"
+  }
+}
